@@ -2,7 +2,7 @@ import type { HeroData }               from '../../data';
 import { Avatar }                      from '../Avatar';
 import { heroSectionStyles as styles } from './HeroSection.styles';
 
-interface HeroSectionProps {
+export interface HeroSectionProps {
   data: HeroData;
 }
 
