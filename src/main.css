@@ -1,1 +1,53 @@
 @import "tailwindcss";
+
+@theme inline {
+  --color-canvas:           var(--theme-canvas);
+  --color-surface:          var(--theme-surface);
+  --color-surface-elevated: var(--theme-surface-elevated);
+
+  --color-ink:              var(--theme-ink);
+  --color-ink-muted:        var(--theme-ink-muted);
+  --color-ink-inverted:     var(--theme-ink-inverted);
+
+  --color-accent:           var(--theme-accent);
+  --color-accent-hover:     var(--theme-accent-hover);
+  --color-accent-soft:      var(--theme-accent-soft);
+
+  --color-edge:             var(--theme-edge);
+  --color-edge-strong:      var(--theme-edge-strong);
+
+  --shadow-card:            var(--theme-shadow-card);
+  --shadow-glow:            var(--theme-shadow-glow);
+}
+
+:root {
+  /* Default: Sage Editorial (біло-чорно-зелена палітра) */
+  --theme-canvas:           #f6f8f7;
+  --theme-surface:          #ffffff;
+  --theme-surface-elevated: #e4efe8;
+
+  --theme-ink:              #18181b;
+  --theme-ink-muted:        #52525b;
+  --theme-ink-inverted:     #ffffff;
+
+  --theme-accent:           #4a7c59;
+  --theme-accent-hover:     #3a6346;
+  --theme-accent-soft:      #cee3d4;
+
+  --theme-edge:             rgba(24, 24, 27, 0.12);
+  --theme-edge-strong:      rgba(74, 124, 89, 0.45);
+
+  --theme-shadow-card: 0 8px 24px -6px rgba(24, 24, 27, 0.06);
+  --theme-shadow-glow: 0 4px 18px -2px rgba(74, 124, 89, 0.22);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-canvas);
+    color:            var(--color-ink);
+
+    min-width: 524px;
+    transition: background-color 0.25s ease, color 0.25s ease;
+    -webkit-font-smoothing: antialiased;
+  }
+}
