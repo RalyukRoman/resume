@@ -1,6 +1,7 @@
 import type { CSSProperties } from 'react';
-import { cn } from '../../lib/utils';
+import { cn }                 from '../../lib/utils';
 
+// region -------- Constants --------
 export const AVATAR_SIZES = {
   sm: 'h-16 w-16 rounded-xl',
   md: 'h-24 w-24 sm:h-28 sm:w-28 rounded-2xl',
@@ -68,3 +69,4 @@ export const avatarStyles = {
 
   fallbackIcon: cn('h-1/2 w-1/2 text-accent/80'),
 } as const;
+// endregion

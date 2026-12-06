@@ -12,7 +12,7 @@ import {
 
 import type { ThemeId, ThemeTokens } from './theme.types';
 
-
+// region -------- Functions & Constants --------
 const TOKEN_TO_CSS_VAR: Record<keyof ThemeTokens, string> = {
   canvas:          '--theme-canvas',
   surface:         '--theme-surface',
@@ -40,6 +40,7 @@ function getInitialTheme(): ThemeId {
   if (saved && saved in THEMES) return saved;
   return DEFAULT_THEME_ID;
 }
+// endregion
 
 export function useTheme() {
   const [themeId, setThemeId] = useState<ThemeId>(getInitialTheme);

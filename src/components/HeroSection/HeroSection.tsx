@@ -2,9 +2,11 @@ import type { HeroData }               from '../../data';
 import { Avatar }                      from '../Avatar';
 import { heroSectionStyles as styles } from './HeroSection.styles';
 
+// region -------- Interfaces --------
 export interface HeroSectionProps {
   data: HeroData;
 }
+// endregion
 
 export function HeroSection({ data }: HeroSectionProps) {
   return (

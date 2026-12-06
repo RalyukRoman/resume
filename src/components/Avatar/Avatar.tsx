@@ -1,5 +1,6 @@
 import { useState } from 'react';
-import { cn } from '../../lib/utils';
+import { cn }       from '../../lib/utils';
+
 import {
   AVATAR_FALLBACK_TEXT_SIZES,
   AVATAR_SIZES,
@@ -7,6 +8,7 @@ import {
   avatarZebraMaskStyle,
 } from './Avatar.styles';
 
+// region -------- Interfaces --------
 export type AvatarSize = keyof typeof AVATAR_SIZES;
 
 export interface AvatarProps {
@@ -17,7 +19,9 @@ export interface AvatarProps {
   zebraFade?: boolean;
   className?: string;
 }
+// endregion
 
+// region -------- Functions --------
 function getInitials(name: string): string {
   return name
     .split(' ')
@@ -26,6 +30,7 @@ function getInitials(name: string): string {
     .map((part) => part[0]?.toUpperCase() ?? '')
     .join('');
 }
+// endregion
 
 export function Avatar({
   src,

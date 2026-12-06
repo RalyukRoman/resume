@@ -1,5 +1,6 @@
 import { cn } from '../../lib/utils';
 
+// region -------- Constants --------
 export const heroSectionStyles = {
   section: cn(
     'relative overflow-hidden',
@@ -37,3 +38,4 @@ export const heroSectionStyles = {
     'tracking-[0.075em] uppercase text-ink-muted'
   ),
 } as const;
+// endregion

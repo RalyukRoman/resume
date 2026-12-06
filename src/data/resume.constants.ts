@@ -1,6 +1,6 @@
 import type { ImageAsset, ResumeData } from './resume.types';
 
-
+// region -------- Constants --------
 export const RESUME_IMAGES = {
   avatar: {
     src: '/images/avatar.webp',
@@ -181,3 +181,4 @@ export const RESUME_DATA: ResumeData = {
     },
   ],
 };
+// endregion

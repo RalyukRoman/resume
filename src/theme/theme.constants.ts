@@ -1,5 +1,6 @@
 import type { ThemeDefinition, ThemeId } from './theme.types';
 
+// region -------- Constants --------
 export const DEFAULT_THEME_ID: ThemeId = 'sage';
 export const THEME_STORAGE_KEY = 'cv-portfolio-theme';
 
@@ -87,3 +88,4 @@ export const THEMES: Record<ThemeId, ThemeDefinition> = {
 };
 
 export const THEME_LIST = Object.values(THEMES);
+// endregion
