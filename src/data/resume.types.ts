@@ -14,6 +14,7 @@ export interface HeroData {
   fullName: string;
   role:     string;
   avatar:   ImageAsset;
+  socials?: SocialLink[];
 }
 
 export interface AboutData {

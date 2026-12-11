@@ -1,6 +1,37 @@
-import type { ImageAsset, ResumeData } from './resume.types';
+import type {
+  ImageAsset,
+  ResumeData,
+  SocialLink,
+} from './resume.types';
 
 // region -------- Constants --------
+const SOCIAL_LINKS: SocialLink[] = [
+  {
+    id:     'github',
+    label:  'GitHub',
+    url:    'https://github.com/',
+    iconId: 'github-icon',
+  },
+  {
+    id:     'linkedin',
+    label:  'LinkedIn',
+    url:    'https://www.linkedin.com/',
+    iconId: 'linkedin-icon',
+  },
+  {
+    id:     'telegram',
+    label:  'Telegram',
+    url:    'https://t.me/',
+    iconId: 'telegram-icon',
+  },
+  {
+    id:     'discord',
+    label:  'Discord',
+    url:    'https://discord.com/',
+    iconId: 'discord-icon',
+  },
+];
+
 export const RESUME_IMAGES = {
   avatar: {
     src: '/images/avatar.webp',
@@ -34,6 +65,7 @@ export const RESUME_DATA: ResumeData = {
     fullName: 'Ралюк Роман Вікторович',
     role:     'Full-Stack Developer',
     avatar:   RESUME_IMAGES.avatar,
+    socials:  SOCIAL_LINKS,
   },
 
   about: {
@@ -48,20 +80,7 @@ export const RESUME_DATA: ResumeData = {
     location:     'Україна',
     availability: 'Відкритий до пропозицій',
     email:        'roman.raliuk@example.com',
-    socials: [
-      {
-        id: 'github',
-        label: 'GitHub',
-        url: 'https://github.com/',
-        iconId: 'github-icon',
-      },
-      {
-        id: 'discord',
-        label: 'Discord',
-        url: 'https://discord.com/',
-        iconId: 'discord-icon',
-      },
-    ],
+    socials:      SOCIAL_LINKS,
   },
 
   experience: [
